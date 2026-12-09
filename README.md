@@ -44,3 +44,24 @@ Me comprometo a fortalecer mis habilidades de liderazgo, mejorar mi comunicació
 ### Mi compromiso personal
 
 Me comprometo a confiar más en mis capacidades, expresar mis ideas con seguridad y estar dispuesta a asumir nuevos retos y responsabilidades. Quiero aprender a ser una persona que no solamente sepa seguir instrucciones, sino que también pueda orientar, motivar y aportar positivamente cuando tenga la oportunidad de liderar.
+
+
+## Misión 3: Trabajo en equipo
+
+**Fecha:** 09 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que trabajar en grupo y trabajar en equipo no significan lo mismo. Comprendí que en un grupo las personas pueden realizar actividades de manera individual, mientras que en un equipo existe una mayor colaboración, comunicación y coordinación para alcanzar un objetivo en común. También entendí que cada integrante cumple un papel importante, ya que los roles y las responsabilidades permiten organizar mejor el trabajo y aprovechar las habilidades de cada persona.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué durante la actividad, en la que nos organizamos en grupos y cada integrante asumió un rol con responsabilidades específicas. A medida que avanzábamos, debíamos analizar nuestro comportamiento y la manera en que trabajábamos para identificar si realmente estábamos funcionando como un grupo o como un equipo, teniendo en cuenta las reglas y los objetivos establecidos. Esto me permitió reconocer la importancia de la participación, la comunicación y el compromiso de todos los integrantes.
+
+### ¿A qué me comprometo?
+
+Me comprometo a participar activamente en los trabajos colaborativos, cumplir con las responsabilidades que me sean asignadas, respetar los roles de mis compañeros y mantener una comunicación clara y respetuosa. También me comprometo a comprender que alcanzar un objetivo en común requiere del esfuerzo y la colaboración de todos.
+
+### Mi compromiso personal
+
+Me comprometo a ser una persona más colaborativa, aprender a escuchar y valorar las ideas de los demás, cumplir con mi papel dentro de cada equipo y ofrecer mi ayuda cuando sea necesario, entendiendo que el éxito colectivo también depende de mi compromiso individual.
