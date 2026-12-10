@@ -65,3 +65,26 @@ Me comprometo a participar activamente en los trabajos colaborativos, cumplir co
 ### Mi compromiso personal
 
 Me comprometo a ser una persona más colaborativa, aprender a escuchar y valorar las ideas de los demás, cumplir con mi papel dentro de cada equipo y ofrecer mi ayuda cuando sea necesario, entendiendo que el éxito colectivo también depende de mi compromiso individual.
+
+
+## Misión 4: Comunicación
+
+**Fecha:** 10 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que la comunicación no consiste solamente en transmitir información, sino en lograr que la otra persona pueda comprender correctamente el mensaje. Entendí la importancia de expresarme con claridad, escuchar atentamente y adaptar mi lenguaje dependiendo de quién recibe la información. También comprendí que, especialmente en el área de tecnología, es importante saber explicar conceptos técnicos de una manera sencilla, utilizando ejemplos y analogías que faciliten su comprensión.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué mediante dos actividades. En la primera, trabajamos en parejas: una persona debía describir un dibujo y la otra representarlo siguiendo las instrucciones recibidas. Esta actividad me permitió reconocer la importancia de dar indicaciones claras, prestar atención a los detalles y escuchar correctamente.
+
+En la segunda actividad, debía explicar un concepto tecnológico a una persona que no tenía conocimientos sobre el tema. Me correspondió explicar qué era un *bug*. Inicialmente tuve algunas dificultades porque utilicé términos demasiado técnicos, lo que hizo que la explicación no fuera tan fácil de comprender. Finalmente, recurrí a una analogía relacionada con la limpieza de una mesa para representar cómo un error puede afectar el funcionamiento de algo y cómo se puede corregir. Esto me permitió entender que es necesario adaptar mis explicaciones a los conocimientos de cada persona.
+
+### ¿A qué me comprometo?
+
+Me comprometo a fortalecer mi comunicación verbal, aprender a explicar mejor mis ideas y evitar utilizar términos técnicos cuando la persona que me escucha no está familiarizada con ellos. También me comprometo a tener más paciencia, escuchar y buscar diferentes maneras de transmitir una información hasta lograr que sea comprendida.
+
+### Mi compromiso personal
+
+Me comprometo a trabajar en mi capacidad para comunicarme con claridad y sencillez, salir de mi zona de comodidad al momento de explicar y aprender a ponerme en el lugar de quien me escucha. Quiero desarrollar la habilidad de transmitir mis conocimientos de manera que cualquier persona pueda comprenderlos, sin importar cuánto sepa sobre el tema.
