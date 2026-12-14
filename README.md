@@ -88,3 +88,24 @@ Me comprometo a fortalecer mi comunicación verbal, aprender a explicar mejor mi
 ### Mi compromiso personal
 
 Me comprometo a trabajar en mi capacidad para comunicarme con claridad y sencillez, salir de mi zona de comodidad al momento de explicar y aprender a ponerme en el lugar de quien me escucha. Quiero desarrollar la habilidad de transmitir mis conocimientos de manera que cualquier persona pueda comprenderlos, sin importar cuánto sepa sobre el tema.
+
+
+## Misión 5: Resolución de problemas
+
+**Fecha:** 11 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que los conflictos pueden presentarse en diferentes entornos, como el personal, familiar, académico y laboral, y que cada uno puede tener distintas causas y formas de solucionarse. Comprendí que resolver problemas requiere analizar las situaciones, mantener una buena comunicación, escuchar diferentes opiniones y buscar soluciones de manera conjunta. También entendí que no siempre se trata de responder rápidamente, sino de comprender el problema para tomar decisiones adecuadas.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué durante una actividad grupal en la que debíamos correr hasta un cono y, cuando nuestro equipo lograba alcanzarlo primero, responder qué tipo de conflicto correspondía a la situación planteada. Para conseguirlo, necesitábamos colaborar, comunicarnos y apoyarnos entre todos, compartiendo nuestros conocimientos para identificar la respuesta correcta. Esta actividad me permitió reconocer la importancia de la participación y el trabajo colectivo para resolver situaciones y alcanzar un objetivo.
+
+### ¿A qué me comprometo?
+
+Me comprometo a desarrollar mi capacidad para analizar los problemas antes de actuar, mantener la calma ante situaciones difíciles y buscar soluciones mediante el diálogo y la colaboración. También me comprometo a escuchar diferentes puntos de vista y evitar que los desacuerdos se conviertan en obstáculos para alcanzar objetivos comunes.
+
+### Mi compromiso personal
+
+Me comprometo a enfrentar las dificultades con una actitud positiva, tener mayor disposición para escuchar y comprender a los demás, y aprender a ver los problemas como oportunidades para mejorar. También quiero fortalecer mi capacidad para encontrar soluciones sin dejar de lado el respeto y la comunicación.
