@@ -109,3 +109,27 @@ Me comprometo a desarrollar mi capacidad para analizar los problemas antes de ac
 ### Mi compromiso personal
 
 Me comprometo a enfrentar las dificultades con una actitud positiva, tener mayor disposición para escuchar y comprender a los demás, y aprender a ver los problemas como oportunidades para mejorar. También quiero fortalecer mi capacidad para encontrar soluciones sin dejar de lado el respeto y la comunicación.
+
+
+
+## Misión 6: Inteligencia emocional
+
+**Fecha:** 14 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que las emociones influyen en nuestro estado de ánimo, nuestra forma de pensar y la manera en que nos comportamos dependiendo de las situaciones que estamos viviendo. Comprendí la importancia de reconocer lo que sentimos y aprender a gestionar nuestras emociones, especialmente en momentos de presión, frustración o dificultad. También entendí que la inteligencia emocional no significa evitar sentir ciertas emociones, sino saber identificarlas, comprenderlas y manejar nuestras reacciones de manera adecuada.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué mediante diferentes actividades grupales que nos permitieron poner a prueba nuestra paciencia, concentración y manejo de las emociones. En uno de los juegos debíamos trasladar cinco pelotas de ping pong de un extremo a otro utilizando diferentes elementos, como palillos, un aro y una lana, mientras trabajábamos contra el reloj. Esta actividad nos permitió experimentar la presión del tiempo y reconocer la importancia de mantener la calma, comunicarnos y colaborar.
+
+También participamos en una actividad de Jenga con preguntas relacionadas con las emociones, en la que recordamos diferentes conceptos, compartimos opiniones y reflexionamos sobre cómo influyen las emociones en nuestra vida cotidiana.
+
+### ¿A qué me comprometo?
+
+Me comprometo a reconocer mejor mis emociones, aprender a controlar mis reacciones y evitar que la presión o la frustración afecten mi comportamiento y mis decisiones. También me comprometo a tener más paciencia, mantener una actitud positiva ante las dificultades y desarrollar una mejor relación conmigo misma y con las personas que me rodean.
+
+### Mi compromiso personal
+
+Me comprometo a dedicar tiempo a reconocer cómo me siento, no actuar impulsivamente ante situaciones difíciles y aprender a mantener la calma cuando las cosas no salen como espero. Quiero fortalecer mi inteligencia emocional para desenvolverme mejor tanto en mi vida personal como en mi futuro entorno profesional.
