@@ -133,3 +133,26 @@ Me comprometo a reconocer mejor mis emociones, aprender a controlar mis reaccion
 ### Mi compromiso personal
 
 Me comprometo a dedicar tiempo a reconocer cómo me siento, no actuar impulsivamente ante situaciones difíciles y aprender a mantener la calma cuando las cosas no salen como espero. Quiero fortalecer mi inteligencia emocional para desenvolverme mejor tanto en mi vida personal como en mi futuro entorno profesional.
+
+
+## Misión 7: Adaptabilidad
+
+**Fecha:** 15 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que la adaptabilidad es la capacidad de ajustarnos a diferentes situaciones, cambios y circunstancias, especialmente cuando las cosas no suceden como las habíamos planeado. Comprendí que la flexibilidad y la adaptabilidad están relacionadas, pero no son exactamente lo mismo: la flexibilidad consiste en tener disposición para modificar nuestras ideas o maneras de actuar, mientras que la adaptabilidad implica ajustar nuestro comportamiento y nuestras estrategias para responder adecuadamente a nuevas situaciones. También entendí que estas habilidades son importantes tanto en nuestra vida personal como en el entorno profesional, donde debemos estar preparados para enfrentar cambios y nuevos desafíos.
+
+### ¿Cómo lo apliqué?
+
+Lo apliqué mediante dos actividades. En la primera, nos organizamos en grupos que representaban diferentes empresas y debíamos desarrollar un proyecto de acuerdo con los requerimientos de un cliente. Sin embargo, a medida que avanzaba la actividad, el cliente cambiaba sus decisiones y necesidades, por lo que teníamos que modificar nuestra planificación y adaptarnos a cada nuevo requerimiento. Esto nos permitió comprender la importancia de mantener una buena comunicación, trabajar en equipo y tener disposición para realizar cambios sin perder de vista el objetivo.
+
+En la segunda actividad, trabajamos en parejas, donde una persona asumía el papel de entrevistador y la otra de entrevistado. Durante el ejercicio debíamos realizar una entrevista, tomar apuntes y evaluar el desempeño de la persona entrevistada. Esta actividad nos permitió practicar nuestra capacidad de comunicación, escucha y adaptación ante diferentes situaciones.
+
+### ¿A qué me comprometo?
+
+Me comprometo a tener una mayor disposición frente a los cambios, evitar aferrarme a una sola manera de hacer las cosas y aprender a buscar alternativas cuando surjan dificultades o nuevas necesidades. También me comprometo a mantener una actitud abierta, escuchar las opiniones de los demás y comprender que los cambios pueden representar oportunidades para aprender y mejorar.
+
+### Mi compromiso personal
+
+Me comprometo a salir de mi zona de comodidad, confiar en mi capacidad para enfrentar situaciones nuevas y no frustrarme cuando las cosas no resulten como las tenía planeadas. Quiero desarrollar una mentalidad más abierta, aprender de cada cambio y entender que adaptarme también significa crecer y prepararme para nuevos retos personales y profesionales.
